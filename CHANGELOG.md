@@ -7,7 +7,7 @@ what goes on the card, and its notes are the release's section below. Entries
 stay short and group related work; how and why it was done is in the
 [plan](docs/plan.md).
 
-## [Unreleased]
+## [1.2.0] — 2026-12-10
 
 ### Recommendations
 
